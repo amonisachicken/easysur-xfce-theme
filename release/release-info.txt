@@ -1,0 +1,8 @@
+EasySur XFCE Theme v1.0.0
+
+Built: 2026-12-09T15:23:15Z
+Variants: Light, Dark (normal opacity, standard scheme)
+Includes: GTK 2/3/4 and XFWM4 1x/1.5x/2x
+
+Themes:   EasySur-XFCE-v1.0.0-themes.tar.xz
+Terminal: EasySur-XFCE-v1.0.0-terminal.tar.xz

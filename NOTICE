@@ -1,0 +1,13 @@
+EasySur XFCE Theme
+==================
+
+EasySur XFCE Theme is a port of the EasySur GTK theme to XFCE, with new
+XFWM4 window decorations. It is distributed under the MIT license.
+
+EasySur is a fork of WhiteSur GTK Theme:
+  https://github.com/vinceliuice/WhiteSur-gtk-theme
+  Copyright (c) 2021 WhiteSur Developers
+  Licensed under the MIT license.
+
+The XFWM4 artwork is derived from the WhiteSur XFWM4 assets, recolored with
+the EasySur macOS 10.1x-style titlebar gradient.
