@@ -94,8 +94,8 @@ if [[ "${has_any_error}" == 'true' ]]; then
   echo; prompt -i "Try '$0 --help' for more information."; echo; exit 1
 fi
 
-if [[ -z "${name}" || "${name}" =~ [/[:space:]] ]]; then
-  prompt -e "ERROR: the theme name must be a non-empty path-safe string."
+if [[ ! "${name}" =~ ^[A-Za-z0-9._-]+$ ]]; then
+  prompt -e "ERROR: the theme name may only contain letters, digits, '.', '_' and '-'."
   exit 1
 fi
 
