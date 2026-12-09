@@ -57,6 +57,7 @@ themes from EasySur, so native CSD windows and XFWM4-decorated windows match.
 
 <p align="center">
   <img src="docs/panel-light.png" alt="EasySur XFCE light panel"/>
+  <img src="docs/panel-dark.png" alt="EasySur XFCE dark panel"/>
 </p>
 
 ### Nord
